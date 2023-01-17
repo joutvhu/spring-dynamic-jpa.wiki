@@ -96,7 +96,7 @@ public DynamicQueryTemplates dynamicQueryTemplates() {
 }
 ```
 
-- From version 2.x.5 `DynamicQueryTemplates` has been moved to package [spring-dynamic-commons](https://github.com/joutvhu/spring-dynamic-commons). Change the package to `com.joutvhu.dynamic.commons.DynamicQueryTemplates`, If you upgrade from old version.
+- Version 2.x.5 `DynamicQueryTemplates` has been moved to package [spring-dynamic-commons](https://github.com/joutvhu/spring-dynamic-commons). Change the package to `com.joutvhu.dynamic.commons.DynamicQueryTemplates`, If you upgrade from old version.
 
 - Each template will start with a template name definition line. The template name definition line must be start with two dash characters (`--`). The template name will have the following syntax.
   
@@ -108,7 +108,7 @@ public DynamicQueryTemplates dynamicQueryTemplates() {
   
   - `methodName` is query method name
   
-  - `queryType`  corresponds to what query type of `@DynamicQuery` annotaion
+  - `queryType`  corresponds to what query type of `@DynamicQuery` annotation
     
   | queryType | DynamicQuery field |
   |:----------:|:-------------:|
